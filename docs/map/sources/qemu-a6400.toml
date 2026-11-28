@@ -120,11 +120,11 @@ records = [
   "E1788",
   "E1789",
   "E1790",
+  "E1833",
+  "E1832",
   "E1837",
   "E1836",
   "E1834",
-  "E1833",
-  "E1832",
   "E1831",
   "E1806",
   "E1805",
@@ -942,7 +942,6 @@ entities = ["qemu.avcam-map"]
 status = "verified-offline"
 text = "Three original FACE preparation helpers clip overlapping regions with an extent floor of 26, shift input fields into working dimensions, and apply Q16 scale factors. The 334 native cases include signed negative centers, every shift from zero to seven, and rounding ties."
 evidence = ["E1833"]
-
 [[claim]]
 id = "C97"
 entities = ["qemu.avcam-map"]
