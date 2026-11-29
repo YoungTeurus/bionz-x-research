@@ -4,7 +4,7 @@ E1860 located the stock face-score interpolation function at `0x63b0a084` and ve
 
 The 20 stock four-byte table records at `0x63e69a2c` consist of a signed halfword knot followed by an unsigned byte ordinate and padding. The tested result is 16 below the first knot and 100 at or above the last. At intermediate x the original returns the lower ordinate plus the nearest integer to the nonnegative change between ordinates, with half-ties rounded up. The independent oracle uses binary search and integer arithmetic. Each original reporting call also receives the input, interpolated output and first strictly greater knot index, or 20 on the upper tail.
 
-The mask getter and the reporter both execute from the pinned image. The fixture stages mask words `0x800` and `0x52000`, with the selected bit clear. The verifier requires the stock report branch, followed by the normalizer's return, in every direct case. The input used by a real camera to select its diagnostic mask is outside this contract.
+The mask getter and the reporter both execute from the pinned image. The original slot at `0x645a5c6c` points to `0x643b64d8`. The fixture stages `0x800` and `0x52000` at offsets +0xe0 and +0xe4. Category 1 selects the latter word. Shifting it right by the report level (11) gives `0xa4`, whose low bit is clear. The verifier requires the stock report branch, followed by the normalizer's return, in every direct case. The input used by a real camera to select its diagnostic mask is outside this contract.
 
 | EXIF consuming window | Record type byte | Signed input field | Result |
 | --- | --- | --- | --- |
