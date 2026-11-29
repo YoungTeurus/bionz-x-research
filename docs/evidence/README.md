@@ -35,6 +35,10 @@ snapshot or its recorded test count.
 
 | ID | Date | Claim |
 | --- | --- | --- |
+| [E1920](1920-avcam-tracking-color-patch-geometry.md) | 2026-11-29 | Color-patch geometry and feature parameters |
+| [E1921](1921-avcam-masked-exposure-word-average.md) | 2026-11-29 | Masked mean of eight exposure words |
+| [E1922](1922-avcam-lens-focal-length-aperture-fractions.md) | 2026-11-29 | Focal-length and aperture fractions in the stock lens table |
+| [E1923](1923-avcam-face-count-and-proxy-report-fields.md) | 2026-11-29 | Face-count, expiry and proxy-image reports |
 | [E1897](1897-avcam-focus-point-spot-metering.md) | 2026-11-29 | Focus-point linked spot metering |
 | [E1898](1898-avcam-stock-exponent-and-exposure-factors.md) | 2026-11-29 | Stock exponent lookup and two exposure-factor encodings |
 | [E1899](1899-avcam-still-extent-selector-routes.md) | 2026-11-29 | Still-image extents across seventeen selectors |
@@ -111,10 +115,6 @@ snapshot or its recorded test count.
 | [E1887](1887-avcam-gamma-table-interpolation-helpers.md) | 2026-11-29 | Four original arithmetic helpers interpolate tone-table entries and divide signed values. The 554 complete returns distinguish signed endpoints, zero-extended interiors and the zero-divisor fallback. |
 | [E1885](1885-avcam-still-picture-record-and-rescale.md) | 2026-11-29 | Three original still-image geometry methods compute sampling-unit extents, copy a 124-byte picture record and calculate two binary32 scale ratios. The replay checks 51 complete returns. |
 | [E1886](1886-avcam-trinityshot-makernote-packed-field.md) | 2026-11-29 | The original six-byte TrinityShot MakerNote preparation builds a packed word or reuses its cached value. The 268 bounded cases verify every source bit and the native store order. |
-| [E1920](1920-avcam-tracking-color-patch-geometry.md) | 2026-11-29 | Six original CF reports identify color-patch bounds and the lambda, clipHog and responseMaskRadius fields. The 599 native windows distinguish inclusive image edges and the three parameter limits. |
-| [E1921](1921-avcam-masked-exposure-word-average.md) | 2026-11-29 | An original exposure reducer selects up to eight words, optionally scales each by eight, and returns their unsigned mean. The 1,144 complete returns cover every low mask, both scaling paths and the empty selection. |
-| [E1922](1922-avcam-lens-focal-length-aperture-fractions.md) | 2026-11-29 | The original lens presentation routine decodes six packed decimal bytes into four fractions. All 98 stock rows run with both destination forms. The 3,292 native returns cover per-field digit conversion, zero fallback, optional output and return status. |
-| [E1923](1923-avcam-face-count-and-proxy-report-fields.md) | 2026-11-29 | Thirty-three native windows verify face report operands, the local human-body count, the expiry comparison and the proxy-image selector. These extend the existing DRT, CompFace and PROXYPin evidence. |
 | [E1839](1839-avcam-scene-aspect-ratios-and-rectangle-formatting.md) | 2026-11-29 | Two complete local scene-image helpers establish aspect pair selection and the 160-by-120 centered rectangle case. |
 | [E1838](1838-avcam-luminance-histogram-normalization-and-rebinning.md) | 2026-11-29 | One bounded YDET slice and one complete table-directed histogram helper distinguish normalization, bin selection, and interpolation. |
 | [E1833](1833-avcam-face-region-clip-shift-and-scale.md) | 2026-11-29 | Three original FACE geometry helpers establish the local overlap, dimension conversion and scale-update contracts. |

@@ -462,7 +462,7 @@
         "tag": "CompFace",
         "strings": 4,
         "state": "LOCATED",
-        "notes": "One of four original formats. On zero helper return, original 0x63B0501C increments the u8 count at +0x15, compares it with +0x14, and reports the updated count and limit when count is at most the limit. Replay checks call 0x63B0507E and format 0x63F6F8E1, including byte wrap. The other reports remain open. E1801. Original updated counter greater than its limit reaches the pre-expiry callback edge. The separate post-callback tail supplies Expired with no numeric substitutions. Two of four formats covered. (E1923)",
+        "notes": "One of four original formats. On zero helper return, original 0x63B0501C increments the u8 count at +0x15, compares it with +0x14, and reports the updated count and limit when count is at most the limit. Replay checks call 0x63B0507E and format 0x63F6F8E1, including byte wrap. The other reports remain open. E1801. One of four original formats. On zero helper return, original 0x63B0501C increments the u8 count at +0x15, compares it with +0x14, and reports the updated count and limit when count is at most the limit. Replay checks call 0x63B0507E and format 0x63F6F8E1, including byte wrap. The other reports remain open. E1801. Original updated counter greater than its limit reaches the pre-expiry callback edge. The separate post-callback tail supplies Expired with no numeric substitutions. Two of four formats covered. (E1923)",
         "auto": {
           "domain": "9R"
         }
@@ -579,7 +579,7 @@
         "tag": "DRT",
         "strings": 4,
         "state": "LOCATED",
-        "notes": "One of four original formats. The null-target path in 0x63B14F14 halves u16 object +0x30/+0x32, writes the results and two constants of 24, and reports the four values at original call 0x63B1502E with format 0x63F71365. Other reports and target selection remain open. E1801. In addition to target frame, original target-face preparation stages four u16 values and the original HumanBody report receives a count computed from six local record words. Three of four formats covered. (E1923)",
+        "notes": "One of four original formats. The null-target path in 0x63B14F14 halves u16 object +0x30/+0x32, writes the results and two constants of 24, and reports the four values at original call 0x63B1502E with format 0x63F71365. Other reports and target selection remain open. E1801. One of four original formats. The null-target path in 0x63B14F14 halves u16 object +0x30/+0x32, writes the results and two constants of 24, and reports the four values at original call 0x63B1502E with format 0x63F71365. Other reports and target selection remain open. E1801. In addition to target frame, original target-face preparation stages four u16 values and the original HumanBody report receives a count computed from six local record words. Three of four formats covered. (E1923)",
         "auto": {
           "domain": "9R"
         }
@@ -1731,7 +1731,7 @@
         "tag": "PROXYPin",
         "strings": 1,
         "state": "LOCATED",
-        "notes": "E1869. Selector 2 at the bounded original local geometry report reads four u16 values at +0x98/+0x9a/+0x8c/+0x8e of original record base 0x64359a08 and forwards them with format 0x63f18b33 at BL 0x6392bbd4. Producer and physical meanings remain open. The original selector predicate admits 1 and 2. A negative signed byte at context +3 enables the report, and selector 2 selects PROXYPin. Four prior u16 source fields are verified again. Their upstream producer remains open. (E1923)",
+        "notes": "E1869. Selector 2 at the bounded original local geometry report reads four u16 values at +0x98/+0x9a/+0x8c/+0x8e of original record base 0x64359a08 and forwards them with format 0x63f18b33 at BL 0x6392bbd4. Producer and physical meanings remain open. E1869. Selector 2 at the bounded original local geometry report reads four u16 values at +0x98/+0x9a/+0x8c/+0x8e of original record base 0x64359a08 and forwards them with format 0x63f18b33 at BL 0x6392bbd4. Producer and physical meanings remain open. The original selector predicate admits 1 and 2. A negative signed byte at context +3 enables the report, and selector 2 selects PROXYPin. Four prior u16 source fields are verified again. Their upstream producer remains open. (E1923)",
         "auto": {
           "domain": "9R"
         }

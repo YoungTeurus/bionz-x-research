@@ -121,10 +121,6 @@ records = [
   "E1788",
   "E1789",
   "E1790",
-  "E1923",
-  "E1922",
-  "E1921",
-  "E1920",
   "E1877",
   "E1876",
   "E1875",
@@ -255,6 +251,10 @@ records = [
   "E1897",
   "E1898",
   "E1899",
+  "E1920",
+  "E1921",
+  "E1922",
+  "E1923",
 ]
 
 [[entity]]
@@ -1571,6 +1571,7 @@ entities = ["qemu.avcam-map"]
 status = "verified-offline"
 text = "Thirty-three native windows verify face report operands, the local human-body count, the expiry comparison and the proxy-image selector. These extend the existing DRT, CompFace and PROXYPin evidence."
 evidence = ["E1923"]
+
 
 [[frontier]]
 id = "F01"
