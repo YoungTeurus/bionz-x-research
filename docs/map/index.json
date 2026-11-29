@@ -1099,7 +1099,9 @@
         "C460",
         "C463",
         "C465",
-        "C479"
+        "C479",
+        "C489",
+        "C490"
       ],
       "inactive_claims": []
     },
@@ -3046,6 +3048,8 @@
         "C602",
         "C603",
         "C604",
+        "C606",
+        "C607",
         "C7000",
         "C6000",
         "C7001",
@@ -21765,6 +21769,38 @@
         "status": "verified-offline"
       }
     ],
+    "E2375": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C489",
+        "file": "2375-avcam-astra-image-size-caches.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C606",
+        "file": "2375-avcam-astra-image-size-caches.md",
+        "status": "verified-offline"
+      }
+    ],
+    "E2376": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C490",
+        "file": "2376-avcam-astra-image-size-presets-and-geometry-calls.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C607",
+        "file": "2376-avcam-astra-image-size-presets-and-geometry-calls.md",
+        "status": "verified-offline"
+      }
+    ],
     "E2701": [
       {
         "area": "qemu-a6400",
@@ -27988,6 +28024,14 @@
       "qemu-a6400"
     ],
     "2373-avcam-rounded-color-quotient.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "2375-avcam-astra-image-size-caches.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "2376-avcam-astra-image-size-presets-and-geometry-calls.md": [
       "imaging-pipeline",
       "qemu-a6400"
     ],

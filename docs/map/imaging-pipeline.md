@@ -4,7 +4,7 @@
 
 - **Scope:** av-cam CC 3D LUT and gamma, the Arrivederci/ARRI color work, debayer/PSF/detail stages, RAW develop, IMX284, CXD90045 DFE sensor front-end (DrvSGC0, SyncSeq, DfeTop, SLVS-EC, RdcW0), Open Gate and high-bit-depth paths, AIF DMA, the RCRAW probes, and the candidate mobile GPU 36-exposure ARW roll pipelines (SpektraFilm and fotufilm-engine).
 - **Evidence span:** see record index; last reviewed 2026-11-28.
-- **Deep review:** 0 of 438 records read in full and checked claim by claim ([curation plan](CURATION_PLAN.md)); the rest are curated from titles, lead paragraphs and consolidated documents.
+- **Deep review:** 0 of 440 records read in full and checked claim by claim ([curation plan](CURATION_PLAN.md)); the rest are curated from titles, lead paragraphs and consolidated documents.
 - **Status legend:** PHYSICAL = observed on the camera/host; OFFLINE = disassembly, Unicorn or static proof; INFERENCE = argued from evidence, not observed directly; RETRACTED/REFUTED = do not rely on, kept to prevent re-derivation.
 
 The evidence records are authoritative; follow the links before acting on a claim.
@@ -399,6 +399,8 @@ Current knowledge:
 - **C463** `OFFLINE` The original still-image extent routine verifies its local table and record selection paths. ([E2346](../evidence/2346-avcam-still-image-extent-table-and-record-selection.md))
 - **C465** `OFFLINE` Original high-resolution geometry computes and formats the local status after constructing its ten-word record. ([E2348](../evidence/2348-avcam-high-resolution-frame-geometry-and-native-status-text.md))
 - **C479** `OFFLINE` Three stock setter suffixes produce the crop cache byte. Two stock checkers read it in bounded stable-snapshot handoffs. ([E2363](../evidence/2363-avcam-local-crop-cache-production-and-stable-snapshots.md))
+- **C489** `OFFLINE` Two stock Astra routines reuse their own cached geometry validity on a size match. For changed dimensions, quiet paths run the original rectangle preparation, set validity on success, and clear it before the diagnostic call if the rectangle does not fit. ([E2375](../evidence/2375-avcam-astra-image-size-caches.md))
+- **C490** `OFFLINE` Two stock Astra callers resolve image-size presets, initialize their local result records and return the cache validity byte through both quiet geometry paths. The diagnostic branches were observed up to their original calls. ([E2376](../evidence/2376-avcam-astra-image-size-presets-and-geometry-calls.md))
 
 ### <a id="img-fc-makernote"></a>FC MakerNote metadata fields
 
@@ -754,7 +756,7 @@ Current knowledge:
 - **C5001** `OFFLINE` The master AIF channel table at 0x63e2374c (GOT[0x645ab0bc]) maps channels 0..5 to AIF0 (0xF3002000, R0..W2 at +0x200..+0x480) and channels 6..11 to AIF1 (0xF3102000, R0..W2 at +0x200..+0x480). Original-code Unicorn replay of all 20 accessors in 0x639af9dc..0x639afe4a reproduces the live physical camera MSC and Live View words in E2291 (0x400 = 0x00000802 / 0x00010802, mode-3 +0x20 = 0xff000000, Live View run bit 31 = 0x80000000), while Ydet writers 0x63cc7f76..0x63cc7f9c, dual-instance snapshotter 0x63bb54c4..0x63bb5594, and [TRK] ring-full original logger 0x63763eb4 verify PQD0/PQD1 (0xF3015000, 0xF3115000) and nine additional S2C functions at 100% instruction coverage. ([E5001](../evidence/5001-avcam-s2c-aif-pqd-pages-and-trk-contracts.md), [E2291](../evidence/2291-avcam-live-msc-vs-liveview-mmio-diff-and-pointers.md))
 - **C5002** `OFFLINE` Whole-image literal, MOVW/MOVT, and Thumb-2 shifted-immediate scans plus 100% original-code Unicorn replay verify the complete IIF0/IIF1 (0xF3120000, 0xF3121000) 64-leaf register bank (0x63cc2c34..0x63cc2f50 and vtable 0x644f9a90 methods 0x6375a090, 0x6375a11c, 0x6375a1cc, 0x6375a2b0), the computed-base ARC0/ARC1 (0xF3011000, 0xF3111000) register bank (0x63cc42de..0x63cc46dc), the selector-gated 0xF300C000/0xF300D000 configurators (0x6375d0c4, 0x6375e3f8, with zero C++ sub-object getters in ILCE-6400 2.00 .text), [TRK] pyramid generator 0x63766538, and Imola state dispatcher 0x6364149c. ([E5002](../evidence/5002-avcam-s2c-iif-arc-and-camcore-subblock-contracts.md))
 
-## Record index (438 files)
+## Record index (440 files)
 
 Extracted from the files themselves: title, first date, and up to two lines that mention a correction, retraction or supersession. Every file under `docs/evidence/` belongs to at least one area.
 
@@ -1194,6 +1196,8 @@ Extracted from the files themselves: title, first date, and up to two lines that
 | [E2371](../evidence/2371-avcam-lens-curve-endpoint-order-and-interpolation.md) | 2026-11-30 | Lens curve endpoint order and interpolation |  | Use Python assertions and Unicorn 2.1.4, with Capstone 5.0.7 (5.0.9 distribution). Both independently extracted copies are the same ILCE-6400 v2.00 build. Each stock ORIL is 16,674,456 bytes at base `0x635c6000`, SHA-256 |
 | [E2372](../evidence/2372-avcam-slow-motion-buffering-selectors.md) | 2026-11-30 | Slow-motion buffering selectors and reports |  |  |
 | [E2373](../evidence/2373-avcam-rounded-color-quotient.md) | 2026-11-30 | Rounded halfword quotient in color calibration |  | The caller's direct BL, a 16-byte corrected S9R index entry, and comparison against the leaf, setting and seven DAG ledgers on `fa7efbe8` and `5af7c019` establish a new local function grade of UNMAPPED → SPEC_READY. The  |
+| [E2375](../evidence/2375-avcam-astra-image-size-caches.md) | 2026-11-30 | Astra image dimensions, geometry and retained size state |  |  |
+| [E2376](../evidence/2376-avcam-astra-image-size-presets-and-geometry-calls.md) | 2026-11-30 | Astra image-size presets and local geometry calls |  |  |
 | [E5000](../evidence/5000-avcam-s2c-mif-pages-and-isp-contracts.md) | 2026-11-29 | S2C MIF0/MIF1 register pages (`0xF3122000`, `0xF3123000`) and 13 ISP/checker function contracts |  |  |
 | [E5001](../evidence/5001-avcam-s2c-aif-pqd-pages-and-trk-contracts.md) | 2026-11-29 | S2C AIF0/AIF1 (`0xF3002000`, `0xF3102000`) & PQD0/PQD1 (`0xF3015000`, `0xF3115000`) register contracts and 9 S2C functions |  |  |
 | [E5002](../evidence/5002-avcam-s2c-iif-arc-and-camcore-subblock-contracts.md) | 2026-11-29 | S2C IIF0/IIF1 (`0xF3120000`, `0xF3121000`), ARC0/ARC1 (`0xF3011000`, `0xF3111000`), & CamCore Sub-Block (`0xF300C000`, `0xF300D000`) Contracts and 8 S2C Functions |  |  |

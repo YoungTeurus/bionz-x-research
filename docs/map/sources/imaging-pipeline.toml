@@ -424,6 +424,8 @@ records = [
   "E2371",
   "E2372",
   "E2373",
+  "E2375",
+  "E2376",
 ]
 
 [[entity]]
@@ -3285,6 +3287,20 @@ entities = ["img.yc-parameters"]
 status = "verified-offline"
 text = "The original color calibration helper adds a half-divisor bias before signed division and returns the low halfword. The caller conditionally uses it to quantize a sample in increments of 100."
 evidence = ["E2373"]
+
+[[claim]]
+id = "C489"
+entities = ["img.frame-geometry"]
+status = "verified-offline"
+text = "Two stock Astra routines reuse their own cached geometry validity on a size match. For changed dimensions, quiet paths run the original rectangle preparation, set validity on success, and clear it before the diagnostic call if the rectangle does not fit."
+evidence = ["E2375"]
+
+[[claim]]
+id = "C490"
+entities = ["img.frame-geometry"]
+status = "verified-offline"
+text = "Two stock Astra callers resolve image-size presets, initialize their local result records and return the cache validity byte through both quiet geometry paths. The diagnostic branches were observed up to their original calls."
+evidence = ["E2376"]
 
 [[frontier]]
 id = "F01"
