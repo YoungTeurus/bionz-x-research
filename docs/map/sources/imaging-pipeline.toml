@@ -416,6 +416,14 @@ records = [
   "E2359",
   "E2360",
   "E2361",
+  "E2363",
+  "E2364",
+  "E2365",
+  "E2366",
+  "E2369",
+  "E2371",
+  "E2372",
+  "E2373",
 ]
 
 [[entity]]
@@ -3221,6 +3229,62 @@ entities = ["img.yc-parameters"]
 status = "verified-offline"
 text = "Original color calibration paths verify level selection and two complete local reciprocal and signed comparison calculations."
 evidence = ["E2361"]
+
+[[claim]]
+id = "C479"
+entities = ["img.frame-geometry"]
+status = "verified-offline"
+text = "Three stock setter suffixes produce the crop cache byte. Two stock checkers read it in bounded stable-snapshot handoffs."
+evidence = ["E2363"]
+
+[[claim]]
+id = "C480"
+entities = ["img.yc-parameters"]
+status = "verified-offline"
+text = "The stock signed interpolator returns the expected wrapped result. The stock wrapper passes a zero-extended halfword to the converter boundary."
+evidence = ["E2364"]
+
+[[claim]]
+id = "C481"
+entities = ["img.recording-paths"]
+status = "verified-offline"
+text = "Bounded original-code replay verifies the timing constructor and the unsigned ceiling helper over their documented input domains."
+evidence = ["E2365"]
+
+[[claim]]
+id = "C482"
+entities = ["img.recording-paths"]
+status = "verified-offline"
+text = "Original high-frame-rate reporting windows verify six diagnostic logger boundaries and two label routes through the shared nominal suffix."
+evidence = ["E2366"]
+
+[[claim]]
+id = "C484"
+entities = ["img.yc-parameters"]
+status = "verified-offline"
+text = "The original color converter computes signed fixed-point lanes. When both round to zero, the converter and its packing wrapper return 0x00010001. Nonzero lanes remain bounded at the floating-point dependency."
+evidence = ["E2369"]
+
+[[claim]]
+id = "C485"
+entities = ["img.optical-curve-fit"]
+status = "verified-offline"
+text = "The original lens routine searches unsigned keys and interpolates halfword samples. Both reversed endpoint pairs supply the exact signed-decimal report operands through the native formatter."
+evidence = ["E2371"]
+
+[[claim]]
+id = "C486"
+entities = ["img.recording-paths"]
+status = "verified-offline"
+text = "The original slow-motion buffering path selects local numeric modes from prepared size and frame-rate fields. Native formatting completes all three texts before the output handoff. Downstream behavior remains outside the replay."
+evidence = ["E2372"]
+
+[[claim]]
+id = "C487"
+entities = ["img.yc-parameters"]
+status = "verified-offline"
+text = "The original color calibration helper adds a half-divisor bias before signed division and returns the low halfword. The caller conditionally uses it to quantize a sample in increments of 100."
+evidence = ["E2373"]
 
 [[frontier]]
 id = "F01"

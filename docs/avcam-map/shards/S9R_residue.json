@@ -245,8 +245,8 @@
       {
         "tag": "Buffering",
         "strings": 3,
-        "state": "LOCATED",
-        "notes": "av-cam.bin SHA-256 90d515cfec8b936f1ba9a69dcac462816b880297752a652474d67c4bba39125e (ILCE-6400 2.00 updater); Thumb disassembly via capstone at base 0x635c6000. Three strings: 0x63f13a88 \"FW: 4KSuperSlowMotion[Buffering] error: IMAGE_FRAME_RATE=%d (enum)\", 0x63f13acb \"FW: 4KSuperSlowMotion[Buffering] error: SYNC_RAW_OUTPUT_SIZE=%d (enum)\" and 0x63f13b12 \"FW: DFE SuperSlowMotion[Buffering] error: IMAGE_FRAME_RATE=%d (enum)\". The first two are used in the Phase 0 function 0x638f6b30 (size 2280), in one block that starts at 0x638f70dc: LDRB.W r2,[r3,#0x48] at 0x638f70dc and CBZ at 0x638f70e0 (to 0x638f7100 when zero); LDR r1,[r3,#0x4c] at 0x638f70e2 and CMP r1,#1 / BNE at 0x638f70e4/0x638f70e6 go to 0x638f70f4 when [r3,#0x4c] != 1: LDR r0 at 0x638f70f4 loads literal 0x638f73d8 and ADD r0,pc at 0x638f70f6 resolves r0 to 0x63f13acb (SYNC_RAW_OUTPUT_SIZE). Otherwise LDR r1,[r3,#0x60] at 0x638f70e8, CMP r1,#1 at 0x638f70ea and BEQ at 0x638f70ec skip the message when equal to 1; when not equal, LDR r0 at 0x638f70ee loads literal 0x638f73d4 and ADD r0,pc at 0x638f70f0 resolves r0 to 0x63f13a88 (IMAGE_FRAME_RATE), then B at 0x638f70f2. Both messages go to BL 0x6393ff0c at 0x638f70f8 with r1 holding the compared field ([r3,#0x4c] or [r3,#0x60]); after the call and on the skip path MOVS r0,#0x21 at 0x638f70fc and B to 0x638f7164. Phase 0 lists BL 0x638f6b30 at 0x638fad70 (in function 0x638fac84). The third string 0x63f13b12 has no Phase 0 string_ref and no pointer-table entry; a whole-image LDR-literal + ADD rX,pc scan finds one load, LDR r0,[pc,#0x2c0] at 0x638f7118 + ADD r0,pc at 0x638f711a in the same function 0x638f6b30, followed by BL 0x6393ff0c at 0x638f711c. Not established: the struct r3 points to, the meaning of the fields at +0x48/+0x4c/+0x60 and of the value 0x21, how 0x638f70dc is reached (its branch source was not identified), and the function name.",
+        "state": "DECOMPILED",
+        "notes": "av-cam.bin SHA-256 90d515cfec8b936f1ba9a69dcac462816b880297752a652474d67c4bba39125e (ILCE-6400 2.00 updater); Thumb disassembly via capstone at base 0x635c6000. Three strings: 0x63f13a88 \"FW: 4KSuperSlowMotion[Buffering] error: IMAGE_FRAME_RATE=%d (enum)\", 0x63f13acb \"FW: 4KSuperSlowMotion[Buffering] error: SYNC_RAW_OUTPUT_SIZE=%d (enum)\" and 0x63f13b12 \"FW: DFE SuperSlowMotion[Buffering] error: IMAGE_FRAME_RATE=%d (enum)\". The first two are used in the Phase 0 function 0x638f6b30 (size 2280), in one block that starts at 0x638f70dc: LDRB.W r2,[r3,#0x48] at 0x638f70dc and CBZ at 0x638f70e0 (to 0x638f7100 when zero); LDR r1,[r3,#0x4c] at 0x638f70e2 and CMP r1,#1 / BNE at 0x638f70e4/0x638f70e6 go to 0x638f70f4 when [r3,#0x4c] != 1: LDR r0 at 0x638f70f4 loads literal 0x638f73d8 and ADD r0,pc at 0x638f70f6 resolves r0 to 0x63f13acb (SYNC_RAW_OUTPUT_SIZE). Otherwise LDR r1,[r3,#0x60] at 0x638f70e8, CMP r1,#1 at 0x638f70ea and BEQ at 0x638f70ec skip the message when equal to 1; when not equal, LDR r0 at 0x638f70ee loads literal 0x638f73d4 and ADD r0,pc at 0x638f70f0 resolves r0 to 0x63f13a88 (IMAGE_FRAME_RATE), then B at 0x638f70f2. Both messages go to BL 0x6393ff0c at 0x638f70f8 with r1 holding the compared field ([r3,#0x4c] or [r3,#0x60]); after the call and on the skip path MOVS r0,#0x21 at 0x638f70fc and B to 0x638f7164. Phase 0 lists BL 0x638f6b30 at 0x638fad70 (in function 0x638fac84). The third string 0x63f13b12 has no Phase 0 string_ref and no pointer-table entry; a whole-image LDR-literal + ADD rX,pc scan finds one load, LDR r0,[pc,#0x2c0] at 0x638f7118 + ADD r0,pc at 0x638f711a in the same function 0x638f6b30, followed by BL 0x6393ff0c at 0x638f711c. Not established: the struct r3 points to, the meaning of the fields at +0x48/+0x4c/+0x60 and of the value 0x21, how 0x638f70dc is reached (its branch source was not identified), and the function name. Subsequent evidence: E2372 verifies all three stock report formats and loaded operands. TBH case 16 gates on owner+8 record byte +0x48. Nonzero checks +0x4c then +0x60 against 1 and supplies selector 0x21. Zero checks +0x60 and selects 0x26/0x25/0x2b/0x2c for 1/2/3/4 or emits the DFE report and supplies 0x26 otherwise. Original signed formatting is replayed to output entry; diagnostic suffixes are staged independently to the stock 0x638f6984 handoff. Adjacent case 17 quiet raw-size-1 path supplies 0x28. Output and downstream behavior remain open.",
         "auto": {
           "domain": "9R"
         }
@@ -1316,8 +1316,8 @@
       {
         "tag": "OVERINF",
         "strings": 1,
-        "state": "LOCATED",
-        "notes": "av-cam.bin SHA-256 90d515cfec8b936f1ba9a69dcac462816b880297752a652474d67c4bba39125e (ILCE-6400 2.00 updater); Thumb disassembly via capstone at base 0x635c6000. String 0x63efc321 (\"LC: Lens: [OVERINF]CamcurveDataError %d %d\") is loaded in function 0x63831254 by LDR/ADD at 0x6383137e/0x63831380 (r0), then BL 0x6393ff0c at 0x63831382. Path: CBNZ r5 at 0x6383133c jumps to 0x63831374; CMP r5,#1 at 0x63831374 / BNE 0x638313b2; CMP r1,r2 at 0x63831378; BEQ at 0x6383137a (to 0x63831402) skips on equal and BHS at 0x6383137c goes to 0x63831388 when r1>=r2, so the message is reached along the fall-through when r5==1 and r1<r2 (unsigned) on this path; r1 and r2 are not reloaded between the CMP and the BL. Domain note: the string text says LC: Lens and camcurve data, which points to lens-side code. Not established: what r1/r2 hold, what OVERINF abbreviates, whether the helper consumes r1/r2 as the two %d values, and other users of this string (only the Phase 0 string_ref and a whole-image halfword scan for LDR/ADD pairs were consulted; no other reference found).",
+        "state": "DECOMPILED",
+        "notes": "av-cam.bin SHA-256 90d515cfec8b936f1ba9a69dcac462816b880297752a652474d67c4bba39125e (ILCE-6400 2.00 updater); Thumb disassembly via capstone at base 0x635c6000. String 0x63efc321 (\"LC: Lens: [OVERINF]CamcurveDataError %d %d\") is loaded in function 0x63831254 by LDR/ADD at 0x6383137e/0x63831380 (r0), then BL 0x6393ff0c at 0x63831382. Path: CBNZ r5 at 0x6383133c jumps to 0x63831374; CMP r5,#1 at 0x63831374 / BNE 0x638313b2; CMP r1,r2 at 0x63831378; BEQ at 0x6383137a (to 0x63831402) skips on equal and BHS at 0x6383137c goes to 0x63831388 when r1>=r2, so the message is reached along the fall-through when r5==1 and r1<r2 (unsigned) on this path; r1 and r2 are not reloaded between the CMP and the BL. Domain note: the string text says LC: Lens and camcurve data, which points to lens-side code. Not established: what r1/r2 hold, what OVERINF abbreviates, whether the helper consumes r1/r2 as the two %d values, and other users of this string (only the Phase 0 string_ref and a whole-image halfword scan for LDR/ADD pairs were consulted; no other reference found). Subsequent evidence: E2371 verifies the first key pair in lens-curve mode 1 at 0x63831254. The stock code compares two unsigned 32-bit keys. A decreasing pair reaches the logger call at 0x63831382. The original formatter renders the later key first and the earlier key second as signed decimal words. Bounded replay checks the text and its length at consumer entry 0x6393f794, from direct entry and two prepared caller windows. Calibration-table production and delivery remain open.",
         "auto": {
           "domain": "9R"
         }
@@ -1325,8 +1325,8 @@
       {
         "tag": "OVERMOD",
         "strings": 1,
-        "state": "LOCATED",
-        "notes": "av-cam.bin SHA-256 90d515cfec8b936f1ba9a69dcac462816b880297752a652474d67c4bba39125e (ILCE-6400 2.00 updater); Thumb disassembly via capstone at base 0x635c6000. Function 0x63831254 (size 504, decoded from its push.w at 0x63831254; Phase 0 call edges show BL callers at 0x63d0e412 and 0x63d0e44e). In the branch entered by CMP r5,#2 at 0x638313b2, CMP r1,r2 at 0x638313b6 is followed by BEQ 0x638313fe and BHS 0x638313c6; on the lower-than path LDR r0,[pc,#0x88] at 0x638313bc (literal word 0x6caf8a at 0x63831448) and ADD r0,pc at 0x638313be resolve r0 to 0x63efc34c (\"LC: Lens: [OVERMOD]CamcurveDataError %d %d\") for the BL at 0x638313c0 to the print helper 0x6393ff0c. The sibling branch (CMP r5,#1) does the same with 0x63efc321 (\"LC: Lens: [OVERINF]CamcurveDataError %d %d\") at 0x6383137e/0x63831380/0x63831382. The string has no literal-pool word, MOVW/MOVT or other PIC ldr+add reference besides 0x638313bc/0x638313be found by a whole-image scan. Domain note: the strings carry the \"LC: Lens:\" prefix and the code multiplies 16-bit table entries (LDR r0,[r4,#0x1c] at 0x6383131a gives the base for the LDRH.W loads at 0x6383132c-0x63831338) and calls 0x635d9b28 (BL at 0x63831358), which reads as lens-curve interpolation but is not proven. Not established: what the tables and r5 modes represent, what %d %d print (r1/r2 are not reloaded between the CMP and the call), and the callers' purpose.",
+        "state": "DECOMPILED",
+        "notes": "av-cam.bin SHA-256 90d515cfec8b936f1ba9a69dcac462816b880297752a652474d67c4bba39125e (ILCE-6400 2.00 updater); Thumb disassembly via capstone at base 0x635c6000. Function 0x63831254 (size 504, decoded from its push.w at 0x63831254; Phase 0 call edges show BL callers at 0x63d0e412 and 0x63d0e44e). In the branch entered by CMP r5,#2 at 0x638313b2, CMP r1,r2 at 0x638313b6 is followed by BEQ 0x638313fe and BHS 0x638313c6; on the lower-than path LDR r0,[pc,#0x88] at 0x638313bc (literal word 0x6caf8a at 0x63831448) and ADD r0,pc at 0x638313be resolve r0 to 0x63efc34c (\"LC: Lens: [OVERMOD]CamcurveDataError %d %d\") for the BL at 0x638313c0 to the print helper 0x6393ff0c. The sibling branch (CMP r5,#1) does the same with 0x63efc321 (\"LC: Lens: [OVERINF]CamcurveDataError %d %d\") at 0x6383137e/0x63831380/0x63831382. The string has no literal-pool word, MOVW/MOVT or other PIC ldr+add reference besides 0x638313bc/0x638313be found by a whole-image scan. Domain note: the strings carry the \"LC: Lens:\" prefix and the code multiplies 16-bit table entries (LDR r0,[r4,#0x1c] at 0x6383131a gives the base for the LDRH.W loads at 0x6383132c-0x63831338) and calls 0x635d9b28 (BL at 0x63831358), which reads as lens-curve interpolation but is not proven. Not established: what the tables and r5 modes represent, what %d %d print (r1/r2 are not reloaded between the CMP and the call), and the callers' purpose. Subsequent evidence: E2371 verifies the last key pair in lens-curve mode 2 at 0x63831254. The stock code compares two unsigned 32-bit keys. A decreasing pair reaches the logger call at 0x638313c0. The original formatter renders the later key first and the earlier key second as signed decimal words. Bounded replay checks the text and its length at consumer entry 0x6393f794, from direct entry and two prepared caller windows. Calibration-table production and delivery remain open.",
         "auto": {
           "domain": "9R"
         }
@@ -2351,8 +2351,8 @@
       {
         "tag": "TIMING120p",
         "strings": 4,
-        "state": "LOCATED",
-        "notes": "One of four indexed formats. Original epilogue 0x6369B886 supplies label 0x63EB859D and the frame-record pointer to original helper 0x6369DFE8. Replay verifies six u32 report operands and the preceding zero-flag caller path with stack factor 2. Interpolation and other formats remain open. E1812.",
+        "state": "DECOMPILED",
+        "notes": "Four of four indexed items. E1812 verifies the nominal label handoff and six raw frame-record operands, with factor 2 on the preceding zero-flag caller path. E2366 verifies stock diagnostic selection and bounded logger operands at 0x6369B908, 0x6369B9C2 and 0x6369BB00, including exact source, format, context accessor and selector word. Provider result is staged. Logger behavior and frame state remain open.",
         "auto": {
           "domain": "9R"
         }
@@ -2360,8 +2360,8 @@
       {
         "tag": "TIMING240p",
         "strings": 4,
-        "state": "LOCATED",
-        "notes": "One of four indexed formats. Original epilogue 0x6369BD34 supplies label 0x63EB872A and the frame-record pointer to original helper 0x6369DFE8. Replay verifies six u32 report operands and the preceding zero-flag caller path with stack factor 4. Interpolation and other formats remain open. E1812.",
+        "state": "DECOMPILED",
+        "notes": "Four of four indexed items. E1812 verifies the nominal label handoff and six raw frame-record operands, with factor 4 on the preceding zero-flag caller path. E2366 verifies stock diagnostic selection and bounded logger operands at 0x6369BDB8, 0x6369BE72 and 0x6369BF8E, including exact source, format, context accessor and selector word. Provider result is staged. Logger behavior and frame state remain open.",
         "auto": {
           "domain": "9R"
         }
@@ -5712,10 +5712,10 @@
   },
   "functions": {
     "total": 56782,
-    "unmapped": 49171,
-    "located": 138,
-    "decompiled": 481,
-    "spec_ready": 6992,
+    "unmapped": 49099,
+    "located": 141,
+    "decompiled": 487,
+    "spec_ready": 7055,
     "entry_points": []
   },
   "notes": [

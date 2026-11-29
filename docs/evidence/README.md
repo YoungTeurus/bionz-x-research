@@ -653,6 +653,16 @@ snapshot or its recorded test count.
 | [E2360](2360-avcam-yc-calc-nr-lfnr-coefficient-selection.md) | 2026-11-29 | YC CalcNrLfnr coefficient selection |
 | [E2361](2361-avcam-calibrated-color-level-selection-and-reciprocal-limits.md) | 2026-11-29 | Calibrated color-level selection and reciprocal limits |
 | [E2362](2362-avcam-batch13-function-accounting.md) | 2026-11-29 | Reconcile S9R function credit after batch 13 |
+| [E2363](2363-avcam-local-crop-cache-production-and-stable-snapshots.md) | 2026-11-29 | Local crop-cache production and stable-snapshot checks |
+| [E2364](2364-avcam-signed-color-interpolation-and-scalar-packing.md) | 2026-11-29 | Signed color interpolation and scalar packing |
+| [E2365](2365-avcam-timing-constructor-and-unsigned-ceiling.md) | 2026-11-29 | High-rate frame records and ceiling division |
+| [E2366](2366-avcam-high-frame-rate-timing-diagnostics.md) | 2026-11-29 | Local high-frame-rate timing diagnostics |
+| [E2367](2367-avcam-batch14-function-accounting.md) | 2026-11-29 | Reconciliation of batch 14 function credits |
+| [E2368](2368-avcam-camhead-numeric-encoder.md) | 2026-11-30 | CamHead numeric encoder and function accounting |
+| [E2369](2369-avcam-color-scalar-conversion.md) | 2026-11-30 | Stock color scalar conversion |
+| [E2371](2371-avcam-lens-curve-endpoint-order-and-interpolation.md) | 2026-11-30 | Lens curve endpoint order and interpolation |
+| [E2372](2372-avcam-slow-motion-buffering-selectors.md) | 2026-11-30 | Slow-motion buffering selectors and reports |
+| [E2373](2373-avcam-rounded-color-quotient.md) | 2026-11-30 | Rounded halfword quotient in color calibration |
 | [E1790](1790-avcam-main-yc-jpeg-request.md) | 2026-11-28 | Two original JPEG selectors and an exact source-format correction for the Main YC registrar. |
 | [E1789](1789-avcam-apsc-and-frame-size-crop.md) | 2026-11-28 | Original crop computation, checker gates and three named camera-setting diagnostics. |
 | [E1788](1788-avcam-color-lut-and-gamma-inverse.md) | 2026-11-28 | Original per-node color LUT packing and local inverse gamma interpolation against independent scalar formulas. |

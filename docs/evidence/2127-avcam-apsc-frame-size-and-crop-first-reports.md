@@ -15,7 +15,7 @@ The two derived sites resolve the same sole `cap_crop_type` format at `0x63f816f
 
 Both source images reproduce 4,200 trials each. Each checker has 1,040 quiet native returns, 920 primary formatted reports and 140 derived formatted reports. Tests independently vary the framing words, capture mode, object gate and report marker. A staged wide negative saved word distinguishes signed display from the unsigned request and crop byte. Twin receipt SHA-256 is `3aa82b3891cb9ed493b6bd4876fb2c0a3783c4600a204194eb47766d9708d6ce`.
 
-The replay uses prepared local saved fields and establishes the first report only. On a simultaneous mismatch the primary report continuation remains open after its consumer. The authentic cached-value producer remains beyond the framing-writer boundaries documented by E1789 and E1904. The helper enters two bytes before the indexed row and receives no function credit. No grade changes are proposed.
+The replay uses prepared local saved fields and establishes the first report only. On a simultaneous mismatch the primary report continuation remains open after its consumer. The authentic cached-value producer remains beyond the framing-writer boundaries documented by E1789 and E1904. [E2363](2363-avcam-local-crop-cache-production-and-stable-snapshots.md) supersedes that producer conclusion through native execution of three writer suffixes and two checker entries. The helper enters two bytes before the indexed row and receives no function credit. No grade changes are proposed.
 
 ## Reproduction
 

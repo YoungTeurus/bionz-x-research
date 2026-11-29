@@ -935,7 +935,8 @@
         "C438",
         "C442",
         "C446",
-        "C450"
+        "C450",
+        "C485"
       ],
       "inactive_claims": []
     },
@@ -1000,7 +1001,10 @@
         "C473",
         "C475",
         "C477",
-        "C478"
+        "C478",
+        "C480",
+        "C484",
+        "C487"
       ],
       "inactive_claims": []
     },
@@ -1094,7 +1098,8 @@
         "C449",
         "C460",
         "C463",
-        "C465"
+        "C465",
+        "C479"
       ],
       "inactive_claims": []
     },
@@ -1390,7 +1395,10 @@
         "C459",
         "C461",
         "C466",
-        "C467"
+        "C467",
+        "C481",
+        "C482",
+        "C486"
       ],
       "inactive_claims": []
     },
@@ -3028,6 +3036,16 @@
         "C591",
         "C592",
         "C593",
+        "C594",
+        "C595",
+        "C596",
+        "C597",
+        "C598",
+        "C599",
+        "C600",
+        "C602",
+        "C603",
+        "C604",
         "C7000",
         "C6000",
         "C7001",
@@ -21601,6 +21619,152 @@
         "status": "verified-offline"
       }
     ],
+    "E2363": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C479",
+        "file": "2363-avcam-local-crop-cache-production-and-stable-snapshots.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C594",
+        "file": "2363-avcam-local-crop-cache-production-and-stable-snapshots.md",
+        "status": "verified-offline"
+      }
+    ],
+    "E2364": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C480",
+        "file": "2364-avcam-signed-color-interpolation-and-scalar-packing.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C595",
+        "file": "2364-avcam-signed-color-interpolation-and-scalar-packing.md",
+        "status": "verified-offline"
+      }
+    ],
+    "E2365": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C481",
+        "file": "2365-avcam-timing-constructor-and-unsigned-ceiling.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C596",
+        "file": "2365-avcam-timing-constructor-and-unsigned-ceiling.md",
+        "status": "verified-offline"
+      }
+    ],
+    "E2366": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C482",
+        "file": "2366-avcam-high-frame-rate-timing-diagnostics.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C597",
+        "file": "2366-avcam-high-frame-rate-timing-diagnostics.md",
+        "status": "verified-offline"
+      }
+    ],
+    "E2367": [
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C598",
+        "file": "2367-avcam-batch14-function-accounting.md",
+        "status": "verified-offline"
+      }
+    ],
+    "E2368": [
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C599",
+        "file": "2368-avcam-camhead-numeric-encoder.md",
+        "status": "verified-offline"
+      }
+    ],
+    "E2369": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C484",
+        "file": "2369-avcam-color-scalar-conversion.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C600",
+        "file": "2369-avcam-color-scalar-conversion.md",
+        "status": "verified-offline"
+      }
+    ],
+    "E2371": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C485",
+        "file": "2371-avcam-lens-curve-endpoint-order-and-interpolation.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C602",
+        "file": "2371-avcam-lens-curve-endpoint-order-and-interpolation.md",
+        "status": "verified-offline"
+      }
+    ],
+    "E2372": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C486",
+        "file": "2372-avcam-slow-motion-buffering-selectors.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C603",
+        "file": "2372-avcam-slow-motion-buffering-selectors.md",
+        "status": "verified-offline"
+      }
+    ],
+    "E2373": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C487",
+        "file": "2373-avcam-rounded-color-quotient.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C604",
+        "file": "2373-avcam-rounded-color-quotient.md",
+        "status": "verified-offline"
+      }
+    ],
     "E2701": [
       {
         "area": "qemu-a6400",
@@ -27787,6 +27951,44 @@
       "qemu-a6400"
     ],
     "2362-avcam-batch13-function-accounting.md": [
+      "qemu-a6400"
+    ],
+    "2363-avcam-local-crop-cache-production-and-stable-snapshots.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "2364-avcam-signed-color-interpolation-and-scalar-packing.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "2365-avcam-timing-constructor-and-unsigned-ceiling.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "2366-avcam-high-frame-rate-timing-diagnostics.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "2367-avcam-batch14-function-accounting.md": [
+      "qemu-a6400"
+    ],
+    "2368-avcam-camhead-numeric-encoder.md": [
+      "qemu-a6400"
+    ],
+    "2369-avcam-color-scalar-conversion.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "2371-avcam-lens-curve-endpoint-order-and-interpolation.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "2372-avcam-slow-motion-buffering-selectors.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "2373-avcam-rounded-color-quotient.md": [
+      "imaging-pipeline",
       "qemu-a6400"
     ],
     "2701-avcam-sysv-ccnr-cmp-fill-replays.md": [

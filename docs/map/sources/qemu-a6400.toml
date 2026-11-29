@@ -728,6 +728,16 @@ records = [
   "E2360",
   "E2361",
   "E2362",
+  "E2363",
+  "E2364",
+  "E2365",
+  "E2366",
+  "E2367",
+  "E2368",
+  "E2369",
+  "E2371",
+  "E2372",
+  "E2373",
 ]
 
 [[entity]]
@@ -5110,6 +5120,76 @@ entities = ["qemu.avcam-map"]
 status = "verified-offline"
 text = "A read-only merge audit restores 45 distinct S9R function credits omitted from the batch-13 aggregate after excluding two exact-address duplicates. The fixed inventory and existing evidence are preserved."
 evidence = ["E2362"]
+
+[[claim]]
+id = "C594"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "Three stock setter suffixes produce the crop cache byte. Two stock checkers read it in bounded stable-snapshot handoffs."
+evidence = ["E2363"]
+
+[[claim]]
+id = "C595"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The stock signed interpolator returns the expected wrapped result. The stock wrapper passes a zero-extended halfword to the converter boundary."
+evidence = ["E2364"]
+
+[[claim]]
+id = "C596"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "Bounded original-code replay verifies the timing constructor and the unsigned ceiling helper over their documented input domains."
+evidence = ["E2365"]
+
+[[claim]]
+id = "C597"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "Original high-frame-rate reporting windows verify six diagnostic logger boundaries and two label routes through the shared nominal suffix."
+evidence = ["E2366"]
+
+[[claim]]
+id = "C598"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The batch-14 merge preserved the evidence for 64 additional S9R functions. Reconciliation with the nine authored function ledgers restores three LOCATED, one DECOMPILED and 60 SPEC_READY credits."
+evidence = ["E2367"]
+
+[[claim]]
+id = "C599"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The original CamHead method updates a selector-specific packed 13-bit value and completes its companion store on private records. Existing page grades remain unchanged."
+evidence = ["E2368"]
+
+[[claim]]
+id = "C600"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The original color converter computes signed fixed-point lanes. When both round to zero, the converter and its packing wrapper return 0x00010001. Nonzero lanes remain bounded at the floating-point dependency."
+evidence = ["E2369"]
+
+[[claim]]
+id = "C602"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The original lens routine searches unsigned keys and interpolates halfword samples. Both reversed endpoint pairs supply the exact signed-decimal report operands through the native formatter."
+evidence = ["E2371"]
+
+[[claim]]
+id = "C603"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The original slow-motion buffering path selects local numeric modes from prepared size and frame-rate fields. Native formatting completes all three texts before the output handoff. Downstream behavior remains outside the replay."
+evidence = ["E2372"]
+
+[[claim]]
+id = "C604"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The original color calibration helper adds a half-divisor bias before signed division and returns the low halfword. The caller conditionally uses it to quantize a sample in increments of 100."
+evidence = ["E2373"]
 
 [[frontier]]
 id = "F01"

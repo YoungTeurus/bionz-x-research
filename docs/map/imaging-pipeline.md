@@ -4,7 +4,7 @@
 
 - **Scope:** av-cam CC 3D LUT and gamma, the Arrivederci/ARRI color work, debayer/PSF/detail stages, RAW develop, IMX284, CXD90045 DFE sensor front-end (DrvSGC0, SyncSeq, DfeTop, SLVS-EC, RdcW0), Open Gate and high-bit-depth paths, AIF DMA, the RCRAW probes, and the candidate mobile GPU 36-exposure ARW roll pipelines (SpektraFilm and fotufilm-engine).
 - **Evidence span:** see record index; last reviewed 2026-11-28.
-- **Deep review:** 0 of 430 records read in full and checked claim by claim ([curation plan](CURATION_PLAN.md)); the rest are curated from titles, lead paragraphs and consolidated documents.
+- **Deep review:** 0 of 438 records read in full and checked claim by claim ([curation plan](CURATION_PLAN.md)); the rest are curated from titles, lead paragraphs and consolidated documents.
 - **Status legend:** PHYSICAL = observed on the camera/host; OFFLINE = disassembly, Unicorn or static proof; INFERENCE = argued from evidence, not observed directly; RETRACTED/REFUTED = do not rely on, kept to prevent re-derivation.
 
 The evidence records are authoritative; follow the links before acting on a claim.
@@ -239,6 +239,7 @@ Current knowledge:
 - **C442** `OFFLINE` The optical sample histories retain the latest 60 coordinate and reciprocal pairs across rollover. The original paired append attempts both updates and returns the reciprocal writer’s status. ([E2325](../evidence/2325-avcam-optical-sample-history-rollover.md))
 - **C446** `OFFLINE` The optical fit checks the sample ordinal, fits a quadratic to three prepared samples, and clamps the selected coordinate to the sampled interval. ([E2329](../evidence/2329-avcam-three-sample-optical-peak-and-ordinal-admission.md))
 - **C450** `OFFLINE` The optical fit routines verify source priority, selection of history lanes and the documented numerical peak cases. ([E2333](../evidence/2333-avcam-optical-peak-source-priority-and-history-lanes.md))
+- **C485** `OFFLINE` The original lens routine searches unsigned keys and interpolates halfword samples. Both reversed endpoint pairs supply the exact signed-decimal report operands through the native formatter. ([E2371](../evidence/2371-avcam-lens-curve-endpoint-order-and-interpolation.md))
 
 ### <a id="img-yc-parameters"></a>YC color parameter interpolation
 
@@ -302,6 +303,9 @@ Current knowledge:
 - **C475** `OFFLINE` Two original photographic color-calibration curves verify bounded numerical round-trip behavior. ([E2358](../evidence/2358-avcam-paired-color-calibration-curves-and-round-trip.md))
 - **C477** `OFFLINE` The original YC CalcNrLfnr routine selects table-driven coefficients and publishes local numerical results. ([E2360](../evidence/2360-avcam-yc-calc-nr-lfnr-coefficient-selection.md))
 - **C478** `OFFLINE` Original color calibration paths verify level selection and two complete local reciprocal and signed comparison calculations. ([E2361](../evidence/2361-avcam-calibrated-color-level-selection-and-reciprocal-limits.md))
+- **C480** `OFFLINE` The stock signed interpolator returns the expected wrapped result. The stock wrapper passes a zero-extended halfword to the converter boundary. ([E2364](../evidence/2364-avcam-signed-color-interpolation-and-scalar-packing.md))
+- **C484** `OFFLINE` The original color converter computes signed fixed-point lanes. When both round to zero, the converter and its packing wrapper return 0x00010001. Nonzero lanes remain bounded at the floating-point dependency. ([E2369](../evidence/2369-avcam-color-scalar-conversion.md))
+- **C487** `OFFLINE` The original color calibration helper adds a half-divisor bias before signed division and returns the low halfword. The caller conditionally uses it to quantize a sample in increments of 100. ([E2373](../evidence/2373-avcam-rounded-color-quotient.md))
 
 ### <a id="img-frame-geometry"></a>Frame coordinates for distortion, subject detection, and exposure metering
 
@@ -394,6 +398,7 @@ Current knowledge:
 - **C460** `OFFLINE` Given a prepared width and height, one original still-image route copies both dimensions. The other enforces minimum margins and rounds the width up to 32. ([E2343](../evidence/2343-avcam-still-extent-lookup-output-and-margin-rounding.md))
 - **C463** `OFFLINE` The original still-image extent routine verifies its local table and record selection paths. ([E2346](../evidence/2346-avcam-still-image-extent-table-and-record-selection.md))
 - **C465** `OFFLINE` Original high-resolution geometry computes and formats the local status after constructing its ten-word record. ([E2348](../evidence/2348-avcam-high-resolution-frame-geometry-and-native-status-text.md))
+- **C479** `OFFLINE` Three stock setter suffixes produce the crop cache byte. Two stock checkers read it in bounded stable-snapshot handoffs. ([E2363](../evidence/2363-avcam-local-crop-cache-production-and-stable-snapshots.md))
 
 ### <a id="img-fc-makernote"></a>FC MakerNote metadata fields
 
@@ -649,6 +654,9 @@ Current knowledge:
 - **C461** `OFFLINE` The original OUTPUT V entry selects two distinct rate values and publishes a negated cache-count quotient. ([E2344](../evidence/2344-avcam-output-video-frame-rate-and-cache-count-arithmetic.md))
 - **C466** `OFFLINE` The stock twin-sequence path renders its local timing fields. ([E2349](../evidence/2349-avcam-twin-sequence-timing-report.md))
 - **C467** `OFFLINE` Bounded original evidence clarifies the judge-start record and keeps its existing tag grade. ([E2350](../evidence/2350-avcam-frame-start-match-and-clear-and-separate-native-text.md))
+- **C481** `OFFLINE` Bounded original-code replay verifies the timing constructor and the unsigned ceiling helper over their documented input domains. ([E2365](../evidence/2365-avcam-timing-constructor-and-unsigned-ceiling.md))
+- **C482** `OFFLINE` Original high-frame-rate reporting windows verify six diagnostic logger boundaries and two label routes through the shared nominal suffix. ([E2366](../evidence/2366-avcam-high-frame-rate-timing-diagnostics.md))
+- **C486** `OFFLINE` The original slow-motion buffering path selects local numeric modes from prepared size and frame-rate fields. Native formatting completes all three texts before the output handoff. Downstream behavior remains outside the replay. ([E2372](../evidence/2372-avcam-slow-motion-buffering-selectors.md))
 
 ### <a id="img-rcraw"></a>RCRAW block (0xF3031xxx) and its probes
 
@@ -746,7 +754,7 @@ Current knowledge:
 - **C5001** `OFFLINE` The master AIF channel table at 0x63e2374c (GOT[0x645ab0bc]) maps channels 0..5 to AIF0 (0xF3002000, R0..W2 at +0x200..+0x480) and channels 6..11 to AIF1 (0xF3102000, R0..W2 at +0x200..+0x480). Original-code Unicorn replay of all 20 accessors in 0x639af9dc..0x639afe4a reproduces the live physical camera MSC and Live View words in E2291 (0x400 = 0x00000802 / 0x00010802, mode-3 +0x20 = 0xff000000, Live View run bit 31 = 0x80000000), while Ydet writers 0x63cc7f76..0x63cc7f9c, dual-instance snapshotter 0x63bb54c4..0x63bb5594, and [TRK] ring-full original logger 0x63763eb4 verify PQD0/PQD1 (0xF3015000, 0xF3115000) and nine additional S2C functions at 100% instruction coverage. ([E5001](../evidence/5001-avcam-s2c-aif-pqd-pages-and-trk-contracts.md), [E2291](../evidence/2291-avcam-live-msc-vs-liveview-mmio-diff-and-pointers.md))
 - **C5002** `OFFLINE` Whole-image literal, MOVW/MOVT, and Thumb-2 shifted-immediate scans plus 100% original-code Unicorn replay verify the complete IIF0/IIF1 (0xF3120000, 0xF3121000) 64-leaf register bank (0x63cc2c34..0x63cc2f50 and vtable 0x644f9a90 methods 0x6375a090, 0x6375a11c, 0x6375a1cc, 0x6375a2b0), the computed-base ARC0/ARC1 (0xF3011000, 0xF3111000) register bank (0x63cc42de..0x63cc46dc), the selector-gated 0xF300C000/0xF300D000 configurators (0x6375d0c4, 0x6375e3f8, with zero C++ sub-object getters in ILCE-6400 2.00 .text), [TRK] pyramid generator 0x63766538, and Imola state dispatcher 0x6364149c. ([E5002](../evidence/5002-avcam-s2c-iif-arc-and-camcore-subblock-contracts.md))
 
-## Record index (430 files)
+## Record index (438 files)
 
 Extracted from the files themselves: title, first date, and up to two lines that mention a correction, retraction or supersession. Every file under `docs/evidence/` belongs to at least one area.
 
@@ -1178,6 +1186,14 @@ Extracted from the files themselves: title, first date, and up to two lines that
 | [E2359](../evidence/2359-avcam-high-resolution-fitting-grid-table-conversion.md) |  | High-resolution fitting-grid table conversion |  |  |
 | [E2360](../evidence/2360-avcam-yc-calc-nr-lfnr-coefficient-selection.md) |  | YC CalcNrLfnr coefficient selection |  | \| 6 \| `0x63977e48` \| Run the six-knot builder and rescale both signed correction halfwords. \| / \| Correction, four s16 \| 8 × (0x56a + 5i + s) \| +0x12 + 2i \| |
 | [E2361](../evidence/2361-avcam-calibrated-color-level-selection-and-reciprocal-limits.md) |  | Calibrated color-level selection and reciprocal limits |  |  |
+| [E2363](../evidence/2363-avcam-local-crop-cache-production-and-stable-snapshots.md) |  | Local crop-cache production and stable-snapshot checks |  | E2127 provenance correction / The writer replays supersede E2127's closing claim about producer provenance. |
+| [E2364](../evidence/2364-avcam-signed-color-interpolation-and-scalar-packing.md) |  | Signed color interpolation and scalar packing |  | \| S9R entry \| Corrected-index size \| Proposed transition \| Observed boundary \| / The wrapper pushes four words, clears its private word at SP+4, overwrites the low halfword with r0 and reloads the complete word into r0. The stock BL at `0x63d90372` transfers that operand to `0x635da098`. Direct entry |
+| [E2365](../evidence/2365-avcam-timing-constructor-and-unsigned-ceiling.md) |  | High-rate frame records and ceiling division |  | The record constructor was previously cited as the stop in E1812. Neither entry appears in the four published function ledgers at `db7386ce` or `e082153c`. The verifier checks the corrected SQLite function extents, S9R o / Set `INDEX_DIR` to a new directory. Build the corrected index with `python -m tools.research.avcam_indexer build "$IMAGE_A" --out "$INDEX_DIR"` from commit `fa7efbe8cbdacabe033a8273c5fb9a9450d37405`. Set `AVCAM_INDEX` to |
+| [E2366](../evidence/2366-avcam-high-frame-rate-timing-diagnostics.md) |  | Local high-frame-rate timing diagnostics |  | Set `INDEX_DIR` to a new directory. Build the corrected index with `python -m tools.research.avcam_indexer build "$IMAGE_A" --out "$INDEX_DIR"` from commit `fa7efbe8cbdacabe033a8273c5fb9a9450d37405`. Set `AVCAM_INDEX` to |
+| [E2369](../evidence/2369-avcam-color-scalar-conversion.md) | 2026-11-30 | Stock color scalar conversion |  | This record documents two original entry routes for the local stock color conversion. It proposes no grade transitions. The indexed owner is E2364's 34-byte wrapper at `0x63d90366` (DECOMPILED). The converter entry at `0 / Use Python assertions and Unicorn 2.1.4. Both independently extracted copies are the same ILCE-6400 v2.00 build. Each stock ORIL is 16,674,456 bytes at base `0x635c6000`, SHA-256 `90d515cfec8b936f1ba9a69dcac462816b880297 |
+| [E2371](../evidence/2371-avcam-lens-curve-endpoint-order-and-interpolation.md) | 2026-11-30 | Lens curve endpoint order and interpolation |  | Use Python assertions and Unicorn 2.1.4, with Capstone 5.0.7 (5.0.9 distribution). Both independently extracted copies are the same ILCE-6400 v2.00 build. Each stock ORIL is 16,674,456 bytes at base `0x635c6000`, SHA-256 |
+| [E2372](../evidence/2372-avcam-slow-motion-buffering-selectors.md) | 2026-11-30 | Slow-motion buffering selectors and reports |  |  |
+| [E2373](../evidence/2373-avcam-rounded-color-quotient.md) | 2026-11-30 | Rounded halfword quotient in color calibration |  | The caller's direct BL, a 16-byte corrected S9R index entry, and comparison against the leaf, setting and seven DAG ledgers on `fa7efbe8` and `5af7c019` establish a new local function grade of UNMAPPED → SPEC_READY. The  |
 | [E5000](../evidence/5000-avcam-s2c-mif-pages-and-isp-contracts.md) | 2026-11-29 | S2C MIF0/MIF1 register pages (`0xF3122000`, `0xF3123000`) and 13 ISP/checker function contracts |  |  |
 | [E5001](../evidence/5001-avcam-s2c-aif-pqd-pages-and-trk-contracts.md) | 2026-11-29 | S2C AIF0/AIF1 (`0xF3002000`, `0xF3102000`) & PQD0/PQD1 (`0xF3015000`, `0xF3115000`) register contracts and 9 S2C functions |  |  |
 | [E5002](../evidence/5002-avcam-s2c-iif-arc-and-camcore-subblock-contracts.md) | 2026-11-29 | S2C IIF0/IIF1 (`0xF3120000`, `0xF3121000`), ARC0/ARC1 (`0xF3011000`, `0xF3111000`), & CamCore Sub-Block (`0xF300C000`, `0xF300D000`) Contracts and 8 S2C Functions |  |  |
