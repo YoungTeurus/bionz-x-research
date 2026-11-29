@@ -792,6 +792,20 @@
       ],
       "inactive_claims": []
     },
+    "img.fc-score": {
+      "area": "imaging-pipeline",
+      "name": "FC face-score normalization",
+      "kind": "process",
+      "address": null,
+      "aliases": [
+        "fc_alg_normalize.cpp"
+      ],
+      "anchor": "imaging-pipeline.md#img-fc-score",
+      "active_claims": [
+        "C54"
+      ],
+      "inactive_claims": []
+    },
     "img.detail-psf": {
       "area": "imaging-pipeline",
       "name": "Debayer, dcv_psf / spica and detail stages",
@@ -1898,7 +1912,8 @@
         "C103",
         "C119",
         "C120",
-        "C121"
+        "C121",
+        "C134"
       ],
       "inactive_claims": [
         "R06",
@@ -12683,6 +12698,22 @@
         "status": "verified-offline"
       }
     ],
+    "E1872": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C54",
+        "file": "1872-avcam-fc-exif-face-score-returns.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C134",
+        "file": "1872-avcam-fc-exif-face-score-returns.md",
+        "status": "verified-offline"
+      }
+    ],
     "E1880": [
       {
         "area": "hardware-live",
@@ -16177,6 +16208,10 @@
       "qemu-a6400"
     ],
     "1860-avcam-fc-normalization-table.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "1872-avcam-fc-exif-face-score-returns.md": [
       "imaging-pipeline",
       "qemu-a6400"
     ],

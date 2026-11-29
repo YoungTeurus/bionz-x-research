@@ -19,6 +19,7 @@ records = [
   "E0556",
   "E0578",
   "E0599-E0610",
+  "E1872",
   "E1860",
   "E1859",
   "E1858",
@@ -96,6 +97,13 @@ kind = "process"
 name = "YKNEE luminance processing"
 aliases = ["YKNEE/EC_YCYKnee.cpp"]
 summary = "Histogram weighting, integer interpolation and smoothing in the original luminance knee path."
+
+[[entity]]
+id = "img.fc-score"
+kind = "process"
+name = "FC face-score normalization"
+aliases = ["fc_alg_normalize.cpp"]
+summary = "Signed score normalization using stock breakpoints and two EXIF byte consumers."
 
 [[entity]]
 id = "img.detail-psf"
@@ -397,6 +405,13 @@ entities = ["img.yknee"]
 status = "verified-offline"
 text = "The original YKNEE path blends histogram bins, smooths an accumulator, and derives a bounded knee value. Its interpolation and two guarded quotient helpers have separate native return fixtures."
 evidence = ["E1858"]
+
+[[claim]]
+id = "C54"
+entities = ["img.fc-score"]
+status = "verified-offline"
+text = "Across every signed 16-bit input, the FC score routine returns the rounded table result through the native masked reporter. Two original EXIF windows store the returned score for type 2 and a sentinel byte for the four other tested types."
+evidence = ["E1872"]
 
 [[frontier]]
 id = "F01"

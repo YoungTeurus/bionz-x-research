@@ -120,6 +120,7 @@ records = [
   "E1788",
   "E1789",
   "E1790",
+  "E1872",
   "E1860",
   "E1859",
   "E1858",
@@ -1018,6 +1019,13 @@ entities = ["qemu.avcam-map"]
 status = "verified-offline"
 text = "FC normalization clamps at the endpoints of a stock 20-record table and interpolates between signed breakpoints. Every interior integer and six tail probes reach the expected report boundary."
 evidence = ["E1860"]
+
+[[claim]]
+id = "C134"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "Across every signed 16-bit input, the FC score routine returns the rounded table result through the native masked reporter. Two original EXIF windows store the returned score for type 2 and a sentinel byte for the four other tested types."
+evidence = ["E1872"]
 
 [[frontier]]
 id = "F01"
