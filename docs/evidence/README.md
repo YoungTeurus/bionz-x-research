@@ -1026,6 +1026,9 @@ snapshot or its recorded test count.
 | [E2514](2514-avcam-yc-byte-and-halfword-calibration-interpolators.md) | 2026-12-02 | YC byte and halfword calibration interpolation |
 | [E2515](2515-avcam-yc-four-knot-calibration-record-composition.md) | 2026-12-02 | Four-knot YC calibration record composition |
 | [E2516](2516-avcam-reciprocal-color-table-reader-and-pair-normalization.md) | 2026-12-02 | Reciprocal color table reader and pair normalization |
+| [E2518](2518-avcam-yc-aperture-gain-calibration-and-adjusted-word.md) | 2026-12-02 | YC aperture gain from calibration to the adjusted word |
+| [E2519](2519-avcam-color-table-length-and-paired-endpoint-corrections.md) | 2026-12-02 | Color table length and paired endpoint corrections |
+| [E2520](2520-avcam-panorama-aspect-fit-and-native-side-selection.md) | 2026-12-02 | Panorama aspect fit and native side selection |
 | [E1790](1790-avcam-main-yc-jpeg-request.md) | 2026-11-28 | Two original JPEG selectors and an exact source-format correction for the Main YC registrar. |
 | [E1789](1789-avcam-apsc-and-frame-size-crop.md) | 2026-11-28 | Original crop computation, checker gates and three named camera-setting diagnostics. |
 | [E1788](1788-avcam-color-lut-and-gamma-inverse.md) | 2026-11-28 | Original per-node color LUT packing and local inverse gamma interpolation against independent scalar formulas. |

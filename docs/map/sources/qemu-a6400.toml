@@ -1034,6 +1034,9 @@ records = [
   "E2514",
   "E2515",
   "E2516",
+  "E2518",
+  "E2519",
+  "E2520",
 ]
 
 [[entity]]
@@ -7613,3 +7616,24 @@ entities = ["qemu.avcam-map"]
 status = "verified-offline"
 text = "The original color dispatcher obtains a packed two-lane result from a four-row reciprocal table. The native reader returns through 126 of 186 local instructions, earning a partial grade for the reader. A separate set of controls verifies threshold ties and saturation."
 evidence = ["E2516"]
+
+[[claim]]
+id = "C738"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The original sharpening caller selects four gain factors and returns with the adjusted word in memory. All 247 local instruction starts execute. Each extract matches 2,700 observed calls and 2,700 hook-free controls, including wide products and adjustment wrap."
+evidence = ["E2518"]
+
+[[claim]]
+id = "C739"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The stock color reader bounds the effective table to three through twenty rows and recomputes the companion lane when an endpoint saturates. Both extracts cover all 186 local instructions, all nine conditional branches in both directions and the ordered pairs of corrections on the first and last segments."
+evidence = ["E2519"]
+
+[[claim]]
+id = "C740"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The stock panorama routine fits and aligns image dimensions, selects the edge side through two original switch tables, and publishes 25 geometry words. Both extracts match 3,960 continuous cases through the next call boundary. The owner retains its existing grade."
+evidence = ["E2520"]
