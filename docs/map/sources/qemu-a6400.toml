@@ -1037,6 +1037,10 @@ records = [
   "E2518",
   "E2519",
   "E2520",
+  "E2521",
+  "E2522",
+  "E2523",
+  "E2524",
 ]
 
 [[entity]]
@@ -7637,3 +7641,31 @@ entities = ["qemu.avcam-map"]
 status = "verified-offline"
 text = "The stock panorama routine fits and aligns image dimensions, selects the edge side through two original switch tables, and publishes 25 geometry words. Both extracts match 3,960 continuous cases through the next call boundary. The owner retains its existing grade."
 evidence = ["E2520"]
+
+[[claim]]
+id = "C741"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The original sharpening parent returns from three ordinary modes using the packaged enable value and both enabled gain selections. Each stock extraction matches 7,200 observed and 7,200 hook-free returns, including both original BL sites and all eight final clamp combinations."
+evidence = ["E2521"]
+
+[[claim]]
+id = "C742"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The original sharpening parent selects a final bounded gain transform with two full-word predicates. Across 7,560 cases per profile and extract, the native path distinguishes multiplication wrap from rounding-addition wrap and checks both predicate outcomes through final publication."
+evidence = ["E2522"]
+
+[[claim]]
+id = "C743"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The stock parent computes sharpening gain and both output bytes through native return for modes 1, 2 and 5. Each extraction passes 19,603 fixtures in each profile, including the mode-five full-word selection and all fourteen nonzero signed user adjustments."
+evidence = ["E2523"]
+
+[[claim]]
+id = "C744"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The original CalcApgain parent has a complete ordinary-mode numerical contract. Four paired replays cover all 388 instructions reachable in modes 1 through 6, all 15 user-switch targets, and 54,523 native returns per extract in each profile. The existing parent grade advances once."
+evidence = ["E2524"]

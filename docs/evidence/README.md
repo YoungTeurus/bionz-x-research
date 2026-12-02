@@ -1029,6 +1029,10 @@ snapshot or its recorded test count.
 | [E2518](2518-avcam-yc-aperture-gain-calibration-and-adjusted-word.md) | 2026-12-02 | YC aperture gain from calibration to the adjusted word |
 | [E2519](2519-avcam-color-table-length-and-paired-endpoint-corrections.md) | 2026-12-02 | Color table length and paired endpoint corrections |
 | [E2520](2520-avcam-panorama-aspect-fit-and-native-side-selection.md) | 2026-12-02 | Panorama aspect fit and native side selection |
+| [E2521](2521-avcam-yc-sharpening-parent-through-gain-and-byte-publication.md) | 2026-12-02 | Sharpening gain and byte publication through the original parent |
+| [E2522](2522-avcam-yc-sharpening-predicate-and-rounded-final-gain.md) | 2026-12-02 | Sharpening predicate and rounded final gain |
+| [E2523](2523-avcam-yc-sharpening-profile-and-inline-calibration-modes.md) | 2026-12-02 | Sharpening profile and inline calibration modes |
+| [E2524](2524-avcam-yc-sharpening-six-mode-parent-return.md) | 2026-12-02 | Sharpening gain and byte outputs for all six ordinary modes |
 | [E1790](1790-avcam-main-yc-jpeg-request.md) | 2026-11-28 | Two original JPEG selectors and an exact source-format correction for the Main YC registrar. |
 | [E1789](1789-avcam-apsc-and-frame-size-crop.md) | 2026-11-28 | Original crop computation, checker gates and three named camera-setting diagnostics. |
 | [E1788](1788-avcam-color-lut-and-gamma-inverse.md) | 2026-11-28 | Original per-node color LUT packing and local inverse gamma interpolation against independent scalar formulas. |

@@ -1121,7 +1121,11 @@
         "C2468",
         "C2514",
         "C2515",
-        "C2518"
+        "C2518",
+        "C2521",
+        "C2522",
+        "C2523",
+        "C2524"
       ],
       "inactive_claims": []
     },
@@ -3812,7 +3816,11 @@
         "C736",
         "C738",
         "C739",
-        "C740"
+        "C740",
+        "C741",
+        "C742",
+        "C743",
+        "C744"
       ],
       "inactive_claims": [
         "R06",
@@ -26501,6 +26509,70 @@
         "status": "verified-offline"
       }
     ],
+    "E2521": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C2521",
+        "file": "2521-avcam-yc-sharpening-parent-through-gain-and-byte-publication.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C741",
+        "file": "2521-avcam-yc-sharpening-parent-through-gain-and-byte-publication.md",
+        "status": "verified-offline"
+      }
+    ],
+    "E2522": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C2522",
+        "file": "2522-avcam-yc-sharpening-predicate-and-rounded-final-gain.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C742",
+        "file": "2522-avcam-yc-sharpening-predicate-and-rounded-final-gain.md",
+        "status": "verified-offline"
+      }
+    ],
+    "E2523": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C2523",
+        "file": "2523-avcam-yc-sharpening-profile-and-inline-calibration-modes.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C743",
+        "file": "2523-avcam-yc-sharpening-profile-and-inline-calibration-modes.md",
+        "status": "verified-offline"
+      }
+    ],
+    "E2524": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C2524",
+        "file": "2524-avcam-yc-sharpening-six-mode-parent-return.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C744",
+        "file": "2524-avcam-yc-sharpening-six-mode-parent-return.md",
+        "status": "verified-offline"
+      }
+    ],
     "E2701": [
       {
         "area": "qemu-a6400",
@@ -38893,6 +38965,22 @@
       "qemu-a6400"
     ],
     "2520-avcam-panorama-aspect-fit-and-native-side-selection.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "2521-avcam-yc-sharpening-parent-through-gain-and-byte-publication.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "2522-avcam-yc-sharpening-predicate-and-rounded-final-gain.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "2523-avcam-yc-sharpening-profile-and-inline-calibration-modes.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "2524-avcam-yc-sharpening-six-mode-parent-return.md": [
       "imaging-pipeline",
       "qemu-a6400"
     ],
