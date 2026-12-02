@@ -1033,6 +1033,8 @@ snapshot or its recorded test count.
 | [E2522](2522-avcam-yc-sharpening-predicate-and-rounded-final-gain.md) | 2026-12-02 | Sharpening predicate and rounded final gain |
 | [E2523](2523-avcam-yc-sharpening-profile-and-inline-calibration-modes.md) | 2026-12-02 | Sharpening profile and inline calibration modes |
 | [E2524](2524-avcam-yc-sharpening-six-mode-parent-return.md) | 2026-12-02 | Sharpening gain and byte outputs for all six ordinary modes |
+| [E2525](2525-avcam-color-pair-threshold-width-and-calibrated-slopes.md) | 2026-12-02 | Color-pair threshold widths and calibrated slopes |
+| [E2526](2526-avcam-color-dispatcher-return-through-endpoint-normalization.md) | 2026-12-02 | Color dispatcher return through endpoint normalization |
 | [E1790](1790-avcam-main-yc-jpeg-request.md) | 2026-11-28 | Two original JPEG selectors and an exact source-format correction for the Main YC registrar. |
 | [E1789](1789-avcam-apsc-and-frame-size-crop.md) | 2026-11-28 | Original crop computation, checker gates and three named camera-setting diagnostics. |
 | [E1788](1788-avcam-color-lut-and-gamma-inverse.md) | 2026-11-28 | Original per-node color LUT packing and local inverse gamma interpolation against independent scalar formulas. |

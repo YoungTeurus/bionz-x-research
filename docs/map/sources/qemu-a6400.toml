@@ -1041,6 +1041,8 @@ records = [
   "E2522",
   "E2523",
   "E2524",
+  "E2525",
+  "E2526",
 ]
 
 [[entity]]
@@ -7669,3 +7671,17 @@ entities = ["qemu.avcam-map"]
 status = "verified-offline"
 text = "The original CalcApgain parent has a complete ordinary-mode numerical contract. Four paired replays cover all 388 instructions reachable in modes 1 through 6, all 15 user-switch targets, and 54,523 native returns per extract in each profile. The existing parent grade advances once."
 evidence = ["E2524"]
+
+[[claim]]
+id = "C745"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The original color dispatcher returns both coefficients in 2,560 cases per profile and stock extract, including a wrapped halfword cutoff, a below-knee unsigned square-root input and narrowed Q13 slopes. The fallback covers 134 of 139 local instruction starts."
+evidence = ["E2525"]
+
+[[claim]]
+id = "C746"
+entities = ["qemu.avcam-map"]
+status = "verified-offline"
+text = "The stock photographic caller returns the corrected color pair in both table-coordinate modes. Paired replays cover all 139 dispatcher instructions and all 24 explicit branch outcomes. One previously unbooked S9R dispatcher advances to SPEC_READY for the local numerical contract."
+evidence = ["E2526"]

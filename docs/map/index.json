@@ -882,7 +882,9 @@
         "C2505",
         "C2512",
         "C2516",
-        "C2519"
+        "C2519",
+        "C2525",
+        "C2526"
       ],
       "inactive_claims": [
         "C7940"
@@ -3820,7 +3822,9 @@
         "C741",
         "C742",
         "C743",
-        "C744"
+        "C744",
+        "C745",
+        "C746"
       ],
       "inactive_claims": [
         "R06",
@@ -26573,6 +26577,38 @@
         "status": "verified-offline"
       }
     ],
+    "E2525": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C2525",
+        "file": "2525-avcam-color-pair-threshold-width-and-calibrated-slopes.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C745",
+        "file": "2525-avcam-color-pair-threshold-width-and-calibrated-slopes.md",
+        "status": "verified-offline"
+      }
+    ],
+    "E2526": [
+      {
+        "area": "imaging-pipeline",
+        "kind": "claim",
+        "id": "C2526",
+        "file": "2526-avcam-color-dispatcher-return-through-endpoint-normalization.md",
+        "status": "verified-offline"
+      },
+      {
+        "area": "qemu-a6400",
+        "kind": "claim",
+        "id": "C746",
+        "file": "2526-avcam-color-dispatcher-return-through-endpoint-normalization.md",
+        "status": "verified-offline"
+      }
+    ],
     "E2701": [
       {
         "area": "qemu-a6400",
@@ -38981,6 +39017,14 @@
       "qemu-a6400"
     ],
     "2524-avcam-yc-sharpening-six-mode-parent-return.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "2525-avcam-color-pair-threshold-width-and-calibrated-slopes.md": [
+      "imaging-pipeline",
+      "qemu-a6400"
+    ],
+    "2526-avcam-color-dispatcher-return-through-endpoint-normalization.md": [
       "imaging-pipeline",
       "qemu-a6400"
     ],
